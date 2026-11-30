@@ -55,7 +55,7 @@ import java.util.Scanner;
         
         }
         else {
-            System.out.println(" Invalid choice. Please select 1-5");
+            System.out.println(" Invalid choice. Please select 1-4");
 
 
 
@@ -73,6 +73,8 @@ import java.util.Scanner;
             System.out.println ("Customer name " + customerName1);
             System.out.println("Service selected " + choice);
             System.out.println("Thank you for choosing AR Detailerz!");
+
+            System.out.println("Thank you Customer");
 
 
 
