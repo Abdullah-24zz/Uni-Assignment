@@ -12,16 +12,31 @@ import java.util.Scanner;
         System.out.println("BUSINESS MANAGEMENT SYSTEM");
         System.out.println("------------------------");
 
-        System.out.println("1. Interior Wash");
-        System.out.println("2. Exterior Wash");
+        int choice = 0;
+
+        Scanner scanner = new Scanner(System.in);
+        
+        while  (choice  != 6)  {
+
+        System.out.println("1. Exterior Wash");
+        System.out.println("2. Interior Wash");
         System.out.println("3. Machine Polishing");
         System.out.println("4. Ceramic Coating");
         System.out.println("5. A full service");
+        System.out.println("6. Exit");
 
 
-        System.out.println("Please choose a service (1-5):");
-        Scanner scanner = new Scanner(System.in);
-        int choice = scanner.nextInt();
+        System.out.println("Please choose a service (1-6):");
+        choice = scanner.nextInt();
+
+        }
+        choice = scanner.nextInt();
+        if (choice == 6)  {
+            System.out.println("Thanks for using AR Detailerz!");
+        }
+        else {
+            // Existing service selection and booking number goes here
+        }
         String serviceName= "";
         int servicePrice = 0;
         System.out.println("Your selected option" + choice);
@@ -49,13 +64,13 @@ import java.util.Scanner;
         }
 
         
-        else if (choice == 4) {
+        else if (choice == 5) {
             System.out.println("A full service ");
 
         
         }
         else {
-            System.out.println(" Invalid choice. Please select 1-4");
+            System.out.println(" Invalid choice. Please select 1-6");
 
 
 
@@ -81,8 +96,8 @@ import java.util.Scanner;
 
 
         }
+    }
 
-        }
 
 
 
