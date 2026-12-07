@@ -1,6 +1,8 @@
 import java.util.Scanner;
 
     public class ARDetailerz {
+        
+    
 
 
 
@@ -29,23 +31,20 @@ import java.util.Scanner;
         System.out.println("Please choose a service (1-6):");
         choice = scanner.nextInt();
 
-        }
-        choice = scanner.nextInt();
+       
         if (choice == 6)  {
             System.out.println("Thanks for using AR Detailerz!");
         }
+
         else {
-            // Existing service selection and booking number goes here
-        }
+
+         // Existing service selection and booking number goes here
         String serviceName= "";
         int servicePrice = 0;
         System.out.println("Your selected option" + choice);
 
-        Scanner Scanner = new Scanner(System.in);
         
-
-        
-        if (choice == 1 ) {
+         if (choice == 1 ) {
             serviceName = "Exterior Wash";
             servicePrice = 20;
         }
@@ -76,6 +75,8 @@ import java.util.Scanner;
 
         }
 
+        
+
 
 
             System.out.println("Enter customer name");
@@ -90,13 +91,17 @@ import java.util.Scanner;
             System.out.println("Thank you for choosing AR Detailerz!");
 
             System.out.println("Thank you Customer");
+     }//closes else
 
 
 
+     }//closes while
 
+       } //closes main  
+        
+    }//closes class
 
-        }
-    }
+    
 
 
 
