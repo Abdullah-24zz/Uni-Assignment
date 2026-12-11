@@ -17,6 +17,11 @@ import java.util.Scanner;
         int choice = 0;
 
         Scanner scanner = new Scanner(System.in);
+        String[] customerNames = new String[10];
+        String[] bookedServices = new String[10];
+        int[] bookingPrices = new int[10];
+
+        int bookingCount = 0;
         
         while  (choice  != 6)  {
 
@@ -71,6 +76,9 @@ import java.util.Scanner;
         else {
             System.out.println(" Invalid choice. Please select 1-6");
 
+            bookedServices[bookingCount] = serviceName;
+            bookingPrices[bookingCount] = servicePrice;
+
 
 
         }
@@ -80,17 +88,18 @@ import java.util.Scanner;
 
 
             System.out.println("Enter customer name");
-            String customerName1= scanner.next();
+            customerNames[bookingCount] = scanner.next();
 
             System.out.println("-------------------------");
             System.out.println("BOOKING CONFIRMATION");
             System.out.println("--------------------------");
 
-            System.out.println ("Customer name " + customerName1);
+            System.out.println ("Customer name " + customerNames [bookingCount]);
             System.out.println("Service selected " + choice);
             System.out.println("Thank you for choosing AR Detailerz!");
 
             System.out.println("Thank you Customer");
+            bookingCount++;
      }//closes else
 
 
@@ -100,7 +109,6 @@ import java.util.Scanner;
        } //closes main  
         
     }//closes class
-
     
 
 
