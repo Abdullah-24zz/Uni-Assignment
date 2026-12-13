@@ -23,7 +23,7 @@ import java.util.Scanner;
 
         int bookingCount = 0;
         
-        while  (choice  != 7)  {
+        while  (choice  != 8)  {
 
         System.out.println("1. Exterior Wash");
         System.out.println("2. Interior Wash");
@@ -31,17 +31,28 @@ import java.util.Scanner;
         System.out.println("4. Ceramic Coating");
         System.out.println("5. A full service");
         System.out.println("6. View all bookings");
-        System.out.println("7. Exit");
+        System.out.println("7. Business Report");
+        System.out.println("8. Exit");
 
 
-        System.out.println("Please choose a service (1-6):");
+        System.out.println("Please choose a service (1-7):");
         choice = scanner.nextInt();
 
        
-        if (choice == 7)  {
+        if (choice == 8)  {
             System.out.println("Thanks for using AR Detailerz!");
         } else if (choice == 6) {
             System.out.println ("BOOKING RECORDS");
+        }else if (choice == 7) {
+            System.out.println("BUSINESS REPORT");
+            System.out.println("Total bookings" + bookingCount);
+            int totalRevenue = 0;
+
+            for (int i = 0; i < bookingCount; i++) {
+                totalRevenue = totalRevenue + bookingPrices[i];
+            }
+
+            System.out.println("Total revenue: £" + totalRevenue);
         }
 
         else {
@@ -67,24 +78,23 @@ import java.util.Scanner;
         }
         else if (choice == 4) {
             serviceName = "Ceramic Coating";
-            servicePrice= 150;
+            servicePrice = 150;
         }
 
         
         else if (choice == 5) {
             System.out.println("A full service ");
+            serviceName = "Full Service";
+            servicePrice = 200;
 
         
         }
         else {
-            System.out.println(" Invalid choice. Please select 1-6");
+            System.out.println(" Invalid choice. Please select 1-5");
+        }
 
             bookedServices[bookingCount] = serviceName;
             bookingPrices[bookingCount] = servicePrice;
-
-
-
-        }
 
         
 
