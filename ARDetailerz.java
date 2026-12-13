@@ -62,8 +62,9 @@ import java.util.Scanner;
         int servicePrice = 0;
         System.out.println("Your selected option" + choice);
 
-        
-         if (choice == 1 ) {
+         if (choice >=1 && choice <=5) {
+
+        if (choice == 1 ) {
             serviceName = "Exterior Wash";
             servicePrice = 20;
         }
@@ -87,17 +88,23 @@ import java.util.Scanner;
             serviceName = "Full Service";
             servicePrice = 200;
 
-        
-        }
-        else {
-            System.out.println(" Invalid choice. Please select 1-5");
+
         }
 
-            bookedServices[bookingCount] = serviceName;
-            bookingPrices[bookingCount] = servicePrice;
+         bookedServices[bookingCount] = serviceName;
+         bookingPrices[bookingCount] = servicePrice;
 
-        
+            bookingCount++;
 
+
+           
+        } else {
+
+    
+            System.out.println(" Invalid choice. Please select 1-8");
+        }
+
+    
 
 
             System.out.println("Enter customer name");
@@ -112,7 +119,6 @@ import java.util.Scanner;
             System.out.println("Thank you for choosing AR Detailerz!");
 
             System.out.println("Thank you Customer");
-            bookingCount++;
      }//closes else
 
 
