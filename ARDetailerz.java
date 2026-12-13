@@ -25,6 +25,7 @@ import java.util.Scanner;
         
         while  (choice  != 8)  {
 
+        displayMenu();
         System.out.println("1. Exterior Wash");
         System.out.println("2. Interior Wash");
         System.out.println("3. Machine Polishing");
@@ -33,9 +34,9 @@ import java.util.Scanner;
         System.out.println("6. View all bookings");
         System.out.println("7. Business Report");
         System.out.println("8. Exit");
+        System.out.println("Please make your selection");
 
 
-        System.out.println("Please choose a service (1-7):");
         choice = scanner.nextInt();
 
        
@@ -126,6 +127,10 @@ import java.util.Scanner;
      }//closes while
 
        } //closes main  
+
+       public static void displayMenu() {
+        //menu instructions
+       }
         
     }//closes class
     
