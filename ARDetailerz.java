@@ -23,22 +23,25 @@ import java.util.Scanner;
 
         int bookingCount = 0;
         
-        while  (choice  != 6)  {
+        while  (choice  != 7)  {
 
         System.out.println("1. Exterior Wash");
         System.out.println("2. Interior Wash");
         System.out.println("3. Machine Polishing");
         System.out.println("4. Ceramic Coating");
         System.out.println("5. A full service");
-        System.out.println("6. Exit");
+        System.out.println("6. View all bookings");
+        System.out.println("7. Exit");
 
 
         System.out.println("Please choose a service (1-6):");
         choice = scanner.nextInt();
 
        
-        if (choice == 6)  {
+        if (choice == 7)  {
             System.out.println("Thanks for using AR Detailerz!");
+        } else if (choice == 6) {
+            System.out.println ("BOOKING RECORDS");
         }
 
         else {
