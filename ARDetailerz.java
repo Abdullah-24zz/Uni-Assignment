@@ -20,6 +20,7 @@ import java.util.Scanner;
         String[] customerNames = new String[10];
         String[] bookedServices = new String[10];
         int[] bookingPrices = new int[10];
+        Booking [] bookings = new Booking [10];
 
         int bookingCount = 0;
         
@@ -105,11 +106,20 @@ import java.util.Scanner;
             System.out.println(" Invalid choice. Please select 1-8");
         }
 
-    
-
+            bookings[bookingCount] = new Booking ();
 
             System.out.println("Enter customer name");
+
             customerNames[bookingCount] = scanner.next();
+
+            bookings[bookingCount].customerName = customerNames[bookingCount];
+            bookings[bookingCount].serviceName= serviceName;
+            bookings[bookingCount].servicePrice  = servicePrice;
+            bookings[bookingCount] = new Booking();
+
+            bookings[bookingCount].customerName = customerNames[bookingCount];
+            bookings[bookingCount].serviceName = serviceName;
+            bookings[bookingCount].servicePrice = servicePrice;
 
             System.out.println("-------------------------");
             System.out.println("BOOKING CONFIRMATION");
@@ -129,9 +139,9 @@ import java.util.Scanner;
        } //closes main  
 
        public static void displayMenu() {
-        //menu instructions
+        //menu instruction
        }
-        
+    
     }//closes class
     
 
