@@ -20,7 +20,7 @@ import java.util.Scanner;
         String[] customerNames = new String[10];
         String[] bookedServices = new String[10];
         int[] bookingPrices = new int[10];
-        Booking [] bookings = new Booking [10];
+        Booking[] bookings = new Booking[10];
 
         int bookingCount = 0;
         
@@ -45,10 +45,22 @@ import java.util.Scanner;
             System.out.println("Thanks for using AR Detailerz!");
         } else if (choice == 6) {
             System.out.println ("BOOKING RECORDS");
-        }else if (choice == 7) {
+
+            if (bookingCount == 0) {
+                System.out.println("No bookings have been made yet");
+
+            }else {
+                for (int i = 0; i < bookingCount; i++) {
+                    System.out.println("Customer:" + bookings [i].getCustomerName());
+                    System.out.println("Service:" + bookings [i].getServiceName());
+                    System.out.println("Price: £" + bookings [i].getServicePrice());
+
+                }
+            }
+            } else if (choice == 7) {
             System.out.println("BUSINESS REPORT");
             System.out.println("Total bookings" + bookingCount);
-            int totalRevenue = 0;
+            int totalRevenue = 0; 
 
             for (int i = 0; i < bookingCount; i++) {
                 totalRevenue = totalRevenue + bookingPrices[i];
@@ -96,8 +108,6 @@ import java.util.Scanner;
          bookedServices[bookingCount] = serviceName;
          bookingPrices[bookingCount] = servicePrice;
 
-            bookingCount++;
-
 
            
         } else {
@@ -110,22 +120,21 @@ import java.util.Scanner;
 
             System.out.println("Enter customer name");
 
+
             customerNames[bookingCount] = scanner.next();
 
-            bookings[bookingCount].customerName = customerNames[bookingCount];
-            bookings[bookingCount].serviceName= serviceName;
-            bookings[bookingCount].servicePrice  = servicePrice;
             bookings[bookingCount] = new Booking();
+            bookings[bookingCount].setCustomerName(customerNames[bookingCount]);
+            bookings[bookingCount].setServiceName(serviceName);
+            bookings[bookingCount].setServicePrice(servicePrice);
+            bookingCount++;
 
-            bookings[bookingCount].customerName = customerNames[bookingCount];
-            bookings[bookingCount].serviceName = serviceName;
-            bookings[bookingCount].servicePrice = servicePrice;
 
             System.out.println("-------------------------");
             System.out.println("BOOKING CONFIRMATION");
             System.out.println("--------------------------");
 
-            System.out.println ("Customer name " + customerNames [bookingCount]);
+            System.out.println ("Customer name " + customerNames [bookingCount-1]);
             System.out.println("Service selected " + choice);
             System.out.println("Thank you for choosing AR Detailerz!");
 
